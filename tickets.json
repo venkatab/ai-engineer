@@ -1,0 +1,8 @@
+[
+  {"id": 101, "priority": "High", "hours_open": 30, "title": "  Login page crashes on Safari "},
+  {"id": 102, "priority": "Low", "hours_open": 5, "title": "Typo on pricing page"},
+  {"id": 103, "priority": "Medium", "hours_open": 52, "title": "Export to CSV times out"},
+  {"id": 104, "priority": "High", "hours_open": 12, "title": "Payment CRASHES at checkout"},
+  {"id": 105, "priority": "Low", "hours_open": 70, "title": "Dark mode colors off"},
+  {"id": 106, "priority": "High", "title": "App crash on startup"}
+]

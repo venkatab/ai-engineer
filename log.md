@@ -36,3 +36,25 @@
 **Question for next time:**
 
 - how do I read data from a file?
+
+## Week 1, Day 3 (Dec 18, 2026)
+
+**Learned:**
+
+- we use colon(:) in every place where a new block starts
+- use dumps/loads for string and dump/load for files
+- json.dumps is similar to json.stringify / json.loads is similar to json.parse
+- to use files use with open("file name","w/a") as f:
+- w when to write and a to append
+- use try and except as try/catch block
+- f ticket["hours_open"]: checks whether the value is truthy, not whether the key exists. 0 counts as false, so valid data gets skipped.
+- A function should only use its own parameters, not variables from outside it.
+- Catch specific errors (KeyError, FileNotFoundError), never a bare except:
+
+**Confused by:**
+
+- Nothing Today
+
+**Question for next time:**
+
+- How do I split my code across multiple files?
