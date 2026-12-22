@@ -58,3 +58,33 @@
 **Question for next time:**
 
 - How do I split my code across multiple files?
+
+## Week 1, Day 4 (Dec 20, 2026)
+
+**Learned:**
+
+- Mostly right; sharpen the wording. Both functions convert a Python object (a dictionary or list) into JSON text. The difference is where the text goes:
+
+json.dumps(data) returns it as a string
+json.dump(data, f) writes it to a file
+
+"Converts a JSON to string" isn't quite right: the input is a Python dictionary or list, and the output is JSON. The load/loads pair goes the other way, from JSON text back to Python.
+
+- why use with to open the file?
+  with closes the file automatically when the block ends, even if an error happens inside it. Without it, you'd have to call f.close() yourself, and if something crashed before that line, the file would be left open and your written data might not be saved. It's a built-in try/finally.
+
+- We can use from filename import a.,b,c to only import parts of the other file
+- use import filename to import entire file
+- use if **name** == "**main**": to run any code only if the execution context is that file, this will exclude any code inthis block to be executed when imported.
+- Python will assign the name as main for thefile it's running and module name for any that are imported
+- dataclasses are used when we use any class specifically for data setup purpose, it will automatically write the constructor for us i.e init
+- use . syntax to read from class/object type and [] to read from dictionary
+- use type hints they are not required but let your IDE warn about the syntax error. Type hints tell us about the data type that's going into a varaibale or what the function might return
+
+- **Confused by:**
+
+- Nothing Today
+
+**Question for next time:**
+
+-
